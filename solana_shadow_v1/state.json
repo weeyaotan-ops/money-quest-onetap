@@ -6,9 +6,9 @@
   "startedAt": "2026-09-26T06:53:00Z",
   "bankrollReferenceSol": 100,
   "counts": {
-    "scans": 268,
-    "discovered": 45883,
-    "candidateDecisions": 45883,
+    "scans": 269,
+    "discovered": 46015,
+    "candidateDecisions": 46015,
     "eligibleSignals": 1,
     "resolved1h": 0,
     "resolved6h": 0,
@@ -78,11 +78,11 @@
   "seenEligibleMints": {
     "DKtofLM6bhb54GQy5YFSWQjQmGiZqAkjzkQJ1LTopump": "2026-11-07T16:23:23.457Z"
   },
-  "lastRunAt": "2026-11-29T19:10:44.251Z",
+  "lastRunAt": "2026-11-30T01:54:12.861Z",
   "lastScanSummary": {
-    "startedAt": "2026-11-29T19:10:44.251Z",
-    "finishedAt": "2026-11-29T19:11:37.074Z",
-    "discovered": 142,
+    "startedAt": "2026-11-30T01:54:12.861Z",
+    "finishedAt": "2026-11-30T01:55:11.098Z",
+    "discovered": 132,
     "eligible": 0
   }
 }
