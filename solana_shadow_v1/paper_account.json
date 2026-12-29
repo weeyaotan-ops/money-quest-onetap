@@ -63,12 +63,12 @@
     "No perfect stop fill is assumed during gaps or liquidity collapses.",
     "Costs are charged per the frozen paper portfolio protocol."
   ],
-  "lastRunAt": "2026-12-28T17:40:54.536Z",
-  "scanCount": 348,
+  "lastRunAt": "2026-12-29T01:47:09.969Z",
+  "scanCount": 349,
   "lastScanSummary": {
-    "startedAt": "2026-12-28T17:40:54.537Z",
-    "finishedAt": "2026-12-28T17:41:45.436Z",
-    "discovered": 168,
+    "startedAt": "2026-12-29T01:47:09.970Z",
+    "finishedAt": "2026-12-29T01:48:02.313Z",
+    "discovered": 182,
     "eligible": 0
   }
 }
